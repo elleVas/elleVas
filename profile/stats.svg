@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">Raffaele vasini&#39;s GitHub stats</title>
-  <desc id="descId">Total Commits: 1204, Commits (2026): 1130, Total PRs: 330, PR Merge Rate: 97.3%, PRs Reviewed: 20, Total Issues: 6, Total Stars Earned: 15. Contributions: 1777</desc>
+  <desc id="descId">Total Commits: 1221, Commits (2026): 1147, Total PRs: 330, PR Merge Rate: 97.3%, PRs Reviewed: 20, Total Issues: 6, Total Stars Earned: 15. Contributions: 1777</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -48,11 +48,11 @@
   <rect x="0.5" y="0.5" rx="6" width="452" height="356" stroke="var(--border)" fill="var(--bg)"/>
   <g transform="translate(22, 22)">
       <g class="stagger" style="animation-delay: 200ms" transform="translate(0, 0)">
-        <text class="figure" x="0" y="30">1204</text>
+        <text class="figure" x="0" y="30">1221</text>
         <text class="caption" x="0" y="47">TOTAL COMMITS</text>
       </g>
       <g class="stagger" style="animation-delay: 290ms" transform="translate(139, 0)">
-        <text class="figure" x="0" y="30">1130</text>
+        <text class="figure" x="0" y="30">1147</text>
         <text class="caption" x="0" y="47">COMMITS</text>
         <text class="qualifier" x="0" y="58">2026</text>
       </g>
